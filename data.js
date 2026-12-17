@@ -1,4 +1,4 @@
-const GOALS = [
+const GOALS_EN = [
 [1,"No Poverty","Keine Armut","Make sure everyone can afford basic needs such as housing, food and clothing.","A family cannot pay for housing or basic necessities.","Support families with fair wages and access to social services.","poverty = Armut; basic needs = Grundbedürfnisse"],
 [2,"Zero Hunger","Kein Hunger","Everyone should have enough healthy food all year round.","Children often go to school without enough food.","Provide school meals and support farmers who grow food sustainably.","hunger = Hunger; crops = Nutzpflanzen"],
 [3,"Good Health and Well-being","Gesundheit und Wohlergehen","People need access to medical care and healthy living conditions.","A community has no nearby doctor or hospital.","Build health centres and provide vaccinations and affordable care.","healthcare = Gesundheitsversorgung; prevent = vorbeugen"],
@@ -17,16 +17,50 @@ const GOALS = [
 [16,"Peace, Justice and Strong Institutions","Frieden, Gerechtigkeit und starke Institutionen","Promote peace, fair laws and institutions that protect people's rights.","People cannot get fair treatment from public institutions.","Strengthen access to justice and protect human rights.","justice = Gerechtigkeit; institutions = Institutionen"],
 [17,"Partnerships for the Goals","Partnerschaften zur Erreichung der Ziele","Countries and organisations need to work together to reach the goals.","A country lacks resources and knowledge to solve a problem alone.","Share knowledge, technology and funding through international cooperation.","partnership = Partnerschaft; cooperation = Zusammenarbeit"]
 ].map(([id,name,de,meaning,problem,example,vocab])=>({id,name,de,meaning,problem,example,vocab}));
-const PHASES = [
+const PHASES_EN = [
 ["Imagine a Perfect World","Create your vision","Mind map","AFB I"],
 ["Discover the 17 Goals","Connect problems with the right goals","17 matches","AFB I"],
 ["Understand the Goals","Explore all 17 and explain four solutions","4 predictions & explanations","AFB II"],
 ["Think Globally","Investigate three real-life scenarios","3 case studies","AFB II–III"],
 ["Act Locally","Design your personal SDG Action Plan","3 chosen goals","AFB III"]
 ];
-const CASES = [
+const CASES_EN = [
 {title:"A village without safe water",story:"A rural village has a well, but its water is polluted. Many children miss school because they are ill. Families have to walk a long way to find safer water.",hint:"well = Brunnen; polluted = verschmutzt; miss school = Unterricht versäumen"},
 {title:"A city with too much waste",story:"A city produces more and more rubbish. Food and usable clothes are thrown away. Waste reaches a nearby river, and residents complain about dirty streets.",hint:"rubbish = Müll; throw away = wegwerfen; residents = Einwohner"},
 {title:"A town facing hotter summers",story:"Summer heatwaves are becoming more frequent. Some homes get very hot, especially for older people. The town has few trees and most people travel by car.",hint:"heatwave = Hitzewelle; frequent = häufig; especially = besonders"}
 ];
-const ACTION_QUESTIONS=["Why is this goal important?","What is the global problem?","What can governments and organisations do?","What can I personally do? Be specific: where, when and how?"];
+const ACTION_QUESTIONS_EN=["Why is this goal important?","What is the global problem?","What can governments and organisations do?","What can I personally do? Be specific: where, when and how?"];
+
+const GOAL_DE_TEXT = [
+["Alle Menschen sollen sich Grundbedürfnisse wie Wohnraum, Nahrung und Kleidung leisten können.","Eine Familie kann sich ihre Wohnung und lebensnotwendige Dinge nicht leisten.","Unterstützt Familien durch faire Löhne und Zugang zu Sozialleistungen.","Denke an das Einkommen und die Grundversorgung."],
+["Alle Menschen sollen das ganze Jahr über genügend gesunde Nahrung haben.","Kinder gehen häufig zur Schule, ohne ausreichend gegessen zu haben.","Bietet Schulmahlzeiten an und unterstützt eine nachhaltige Landwirtschaft.","Denke an Ernährungssicherheit und Landwirtschaft."],
+["Alle Menschen brauchen Zugang zu medizinischer Versorgung und gesunde Lebensbedingungen.","In einer Gemeinde gibt es weder einen Arzt noch ein Krankenhaus in der Nähe.","Errichtet Gesundheitszentren und ermöglicht Impfungen und bezahlbare medizinische Versorgung.","Denke an Vorsorge, Behandlung und Gesundheit."],
+["Alle Kinder und Erwachsenen sollen die Möglichkeit haben, zu lernen.","Einige Kinder können nicht zur Schule gehen oder haben keine Lernmaterialien.","Bildet Lehrkräfte aus, schafft Schulgebühren ab und macht Schulen zugänglich.","Denke an gleiche Bildungschancen."],
+["Alle Menschen sollen unabhängig von ihrem Geschlecht die gleichen Rechte und Chancen haben.","Mädchen haben schlechtere Chancen, eine Schule zu besuchen, als Jungen.","Schützt gleiche Rechte und bekämpft Diskriminierung.","Denke an die Gleichberechtigung von Mädchen und Jungen."],
+["Alle Menschen sollen Zugang zu sauberem Trinkwasser und Toiletten haben.","Ein Dorf ist für sein Trinkwasser auf einen verschmutzten Fluss angewiesen.","Baut sichere Trinkwassersysteme und reinigt Abwasser.","Denke an Trinkwasser, Hygiene und Abwasser."],
+["Energie soll zuverlässig, bezahlbar und möglichst umweltschonend sein.","Haushalte haben keinen zuverlässigen Strom oder verwenden umweltschädliche Brennstoffe.","Baut Wind- und Solarenergie aus und verbessert die Energieeffizienz.","Denke an erneuerbare Energie und Stromversorgung."],
+["Menschen brauchen sichere Arbeitsplätze, faire Löhne und Möglichkeiten, ihren Lebensunterhalt zu verdienen.","Arbeiter haben gefährliche Arbeitsplätze und verdienen nicht genug zum Leben.","Schützt Arbeitnehmer, bietet berufliche Bildung an und schafft faire Arbeitsbedingungen.","Denke an faire Arbeitsbedingungen."],
+["Zuverlässige Verkehrswege, Kommunikationsnetze und nachhaltige Technologien sollen aufgebaut werden.","Abgelegene Gemeinden haben keinen ausreichenden Zugang zu Verkehrsmitteln und Internet.","Verbessert öffentliche Infrastruktur und investiert in umweltfreundlichere Technologien.","Infrastruktur umfasst z. B. Straßen, Netze und Verkehrswege."],
+["Ungerechte Unterschiede bei den Chancen innerhalb und zwischen Ländern sollen verringert werden.","Menschen mit Behinderung stoßen beim Zugang zu Dienstleistungen und Arbeitsplätzen auf Hindernisse.","Gestaltet öffentliche Angebote barrierefrei und fördert Chancengleichheit.","Denke an Barrieren und Teilhabe."],
+["Städte und Gemeinden sollen sicher, inklusiv und umweltfreundlich sein.","Eine wachsende Stadt hat viel Verkehr und zu wenig bezahlbaren Wohnraum.","Verbessert öffentliche Verkehrsmittel, Wohnraum und Grünflächen.","Denke an die Lebensqualität in Städten."],
+["Ressourcen sollen sparsam genutzt und Abfälle bei Herstellung und Konsum verringert werden.","Geschäfte werfen brauchbare Produkte weg und Familien verschwenden Lebensmittel.","Repariert Produkte, reduziert Verpackungen und vermeidet Lebensmittelverschwendung.","Konsum bezeichnet den Verbrauch von Waren und Dienstleistungen."],
+["Der Klimawandel soll bekämpft und die Anpassung an seine Folgen verbessert werden.","Hitzewellen und Überschwemmungen bedrohen Menschen und ihre Häuser.","Verringert den Ausstoß von Treibhausgasen und bereitet Gemeinden auf Extremwetter vor.","Denke an Klimaschutz und Klimaanpassung."],
+["Meere und ihre Ökosysteme sollen geschützt werden.","Plastik und andere Verschmutzungen schaden Meerestieren.","Reduziert Plastikabfälle und schützt marine Lebensräume.","Marine Lebensräume sind Lebensräume im Meer."],
+["Wälder, Böden, Wildtiere und Artenvielfalt sollen geschützt werden.","Wälder werden gerodet und Tiere verlieren ihre Lebensräume.","Schützt Naturgebiete und stellt geschädigte Ökosysteme wieder her.","Artenvielfalt bezeichnet die Vielfalt von Pflanzen- und Tierarten."],
+["Frieden, gerechte Gesetze und Institutionen, die Menschenrechte schützen, sollen gefördert werden.","Menschen werden von staatlichen Einrichtungen nicht gerecht behandelt.","Verbessert den Zugang zur Justiz und schützt die Menschenrechte.","Justiz umfasst z. B. Gerichte und Rechtsprechung."],
+["Länder und Organisationen müssen zusammenarbeiten, um die Ziele zu erreichen.","Ein Land verfügt nicht über genügend Mittel und Wissen, um ein Problem allein zu lösen.","Teilt Wissen, Technologien und Finanzmittel durch internationale Zusammenarbeit.","Denke an Zusammenarbeit zwischen Ländern und Organisationen."]
+];
+const GOALS_DE=GOALS_EN.map((g,i)=>({...g,name:g.de,meaning:GOAL_DE_TEXT[i][0],problem:GOAL_DE_TEXT[i][1],example:GOAL_DE_TEXT[i][2],vocab:GOAL_DE_TEXT[i][3]}));
+const PHASES_DE=[
+["Stell dir eine perfekte Welt vor","Entwickle deine eigene Vorstellung","Mindmap","AFB I"],
+["Entdecke die 17 Ziele","Ordne Probleme den passenden Zielen zu","17 Zuordnungen","AFB I"],
+["Verstehe die Ziele","Entdecke alle 17 und erkläre vier Lösungen","4 Vermutungen und Erklärungen","AFB II"],
+["Denke global","Untersuche drei lebensnahe Situationen","3 Fallbeispiele","AFB II–III"],
+["Handle lokal","Entwickle deinen persönlichen SDG-Aktionsplan","3 ausgewählte Ziele","AFB III"]
+];
+const CASES_DE=[
+{title:"Ein Dorf ohne sauberes Trinkwasser",story:"Ein Dorf auf dem Land hat einen Brunnen, dessen Wasser jedoch verschmutzt ist. Viele Kinder fehlen in der Schule, weil sie krank sind. Familien müssen einen langen Weg zurücklegen, um saubereres Wasser zu finden.",hint:"Überlege, wie Wasserqualität, Gesundheit und Bildung zusammenhängen."},
+{title:"Eine Stadt mit zu viel Abfall",story:"Eine Stadt produziert immer mehr Müll. Lebensmittel und brauchbare Kleidung werden weggeworfen. Abfälle gelangen in einen nahe gelegenen Fluss und die Einwohner beschweren sich über verschmutzte Straßen.",hint:"Überlege, an welchen Stellen Abfall vermieden werden könnte und wer handeln kann."},
+{title:"Eine Stadt mit immer heißeren Sommern",story:"Hitzewellen im Sommer treten immer häufiger auf. Manche Wohnungen werden sehr heiß, was besonders für ältere Menschen problematisch ist. Die Stadt hat wenige Bäume und die meisten Menschen fahren mit dem Auto.",hint:"Unterscheide Maßnahmen gegen den Klimawandel und Maßnahmen zur Anpassung an Hitze."}
+];
+const ACTION_QUESTIONS_DE=["Warum ist dieses Ziel wichtig?","Welches globale Problem soll damit gelöst werden?","Was können Regierungen und Organisationen tun?","Was kann ich persönlich tun? Beschreibe konkret: wo, wann und wie?"];

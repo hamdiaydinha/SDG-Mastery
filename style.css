@@ -3,3 +3,6 @@
 [hidden]{display:none!important}
 .hero-icons{transform:none}
 .hero-icons img:nth-child(n){transform:none}
+.language-picker{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.language-picker button[aria-pressed="true"]{background:var(--deep);color:#fff;border-color:var(--deep)}
+@media(max-width:500px){.language-picker button{font-size:.75rem;padding:7px;min-height:36px}.language-picker{gap:4px}.phase-card .status{white-space:normal;text-align:right}.brand-mark{flex-shrink:0}}
