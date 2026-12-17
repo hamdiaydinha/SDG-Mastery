@@ -1,0 +1,20 @@
+Original SDG icons – United Nations, https://sdgs.un.org/goals
+Original files downloaded unmodified from the following URLs:
+https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-01.jpg -> sdg/goal-01.jpg
+https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-02.jpg -> sdg/goal-02.jpg
+https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-03.jpg -> sdg/goal-03.jpg
+https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-04.jpg -> sdg/goal-04.jpg
+https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-05.jpg -> sdg/goal-05.jpg
+https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-06.jpg -> sdg/goal-06.jpg
+https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-07.jpg -> sdg/goal-07.jpg
+https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-08.jpg -> sdg/goal-08.jpg
+https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-09.jpg -> sdg/goal-09.jpg
+https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-10.jpg -> sdg/goal-10.jpg
+https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-11.jpg -> sdg/goal-11.jpg
+https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-12.jpg -> sdg/goal-12.jpg
+https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-13.jpg -> sdg/goal-13.jpg
+https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-14.jpg -> sdg/goal-14.jpg
+https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-15.jpg -> sdg/goal-15.jpg
+https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-16.jpg -> sdg/goal-16.jpg
+https://sdgs.un.org/sites/default/files/goals/E_SDG_Icons-17.jpg -> sdg/goal-17.jpg
+Usage guidelines: https://www.un.org/sustainabledevelopment/news/communications-material/
